@@ -1,0 +1,15 @@
+# runtime control
+orchestrator/.STOP
+orchestrator/.APPROVE
+
+# outputs
+orchestrator/logs/
+orchestrator/outputs/
+
+# venvs
+**/venv/
+
+# Python junk
+__pycache__/
+*.pyc
+.env
